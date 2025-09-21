@@ -1,0 +1,16 @@
+spring:
+  redis:
+    host: localhost
+    port: 16379
+server:
+  port: 8081
+
+
+redisson:
+  singleServerConfig:
+    address: "redis://127.0.0.1:16379"
+    database: 0
+    connectionPoolSize: 64
+    connectionMinimumIdleSize: 10
+  threads: 4
+  nettyThreads: 8
